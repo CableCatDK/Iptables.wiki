@@ -84,8 +84,3 @@ iface eth1 inet manual
 
 Debugging
  cat /proc/net/bonding/bond0
-
-
-[[Category:Cisco]]
-[[Category:Linux]]
-[[Category:Layer 2]]
