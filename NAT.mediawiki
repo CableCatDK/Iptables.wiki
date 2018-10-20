@@ -120,6 +120,3 @@ Demonen conntrackd kan logge alle states iptables har. Dermed kan der laves en f
  
  #Se logfilen
  cat /var/log/conntrackd-stats.log
-
-[[Category:Linux]]
-[[Category:Layer 3]]
