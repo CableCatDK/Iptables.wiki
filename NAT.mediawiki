@@ -33,7 +33,7 @@ Husk at læs: [[Permanent setup og tweaks af iptables]], ellers så virker det i
 #Ulovligt P2P fildeling bør begrænses.
 
 ===Flowcart af reglerne===
-[[File:Avanceret_NAT_flowcart.png]]
+[[https://github.com/CableCatDK/Iptables/blob/master/Avanceret_NAT_flowcart.png]]
 
 ===Iptables regler===
 Opret chains til senere brug:
