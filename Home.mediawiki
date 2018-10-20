@@ -1,8 +1,7 @@
 ==Video==
 Introduktion til iptables:
 *[http://www.youtube.com/watch?v=FxfNGou9u30 Se på YouTube]
-*[http://wiki.iptables.dk/s/files/2010-10-16_introduktion_til_iptables.mkv Download video] [270MB]
-*[http://wiki.iptables.dk/s/files/2010-10-16_introduktion_til_iptables_-_bilag.pdf Download bilag] [2MB]
+*[https://github.com/CableCatDK/Iptables/blob/master/2010-10-16_introduktion_til_iptables_-_bilag.pdf Download bilag] [2MB]
 
 ==Iptables==
 *[[Firewall]]: Beskyt en computer eller et netværk
