@@ -13,7 +13,7 @@ Introduktion til iptables:
 *[[VLAN]]: Overfør flere netværk igennem et link
 
 == Iptables flowchart ==
-[[Image:Netfilter-packet-flow.svg|900px]]
+[[https://github.com/CableCatDK/Iptables/blob/master/Netfilter-packet-flow.svg|900px]]
 
 == Telnet og dansk tastatur==
 
